@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 132,
-  "name": "1.5",
+  "ver": 133,
+  "name": "1.6",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 4841295,
-  "sha256": "46bcd66cc32800ed88008be74135f5d3dd361b6f41767f3b7fe9d48d0bb24ba6",
+  "size": 4857271,
+  "sha256": "08f2101d5633f6bb2d5d5a5a30be748d7b412b579c4af771bb4687e367e5965d",
   "minApk": 4,
-  "notes": "Smoother racing, flicker fixes and more settings."
+  "notes": "Open parties anyone can join, kick players, a 30 bot field, harder crashes and less lag."
  }
 }
