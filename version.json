@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 138,
-  "name": "1.11",
+  "ver": 139,
+  "name": "1.12",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 5931364,
-  "sha256": "45de1cc2edd593b17c9bf257cedf8af3bd59c40736b856d0b0d4b2c5d95e39b4",
+  "size": 6151154,
+  "sha256": "0f20f271783a21ded244b189d21a49773ffb210d39700087f19e6e9bbc88edb9",
   "minApk": 4,
-  "notes": "Fixed the frozen picture in online races without bots. Rally now runs through real woods, throws more dirt, and drifts on its own when you steer into a corner on the gas."
+  "notes": "Sound stops when you leave a race. Replay cameras: Auto, Follow and First person, and they stay out of walls and the ground. Arrow and slide sensitivity in settings. The host turns hitboxes on or off for the whole race."
  }
 }
