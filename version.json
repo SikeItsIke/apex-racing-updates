@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 137,
-  "name": "1.10",
+  "ver": 138,
+  "name": "1.11",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 5918948,
-  "sha256": "c96e4e38b8f32d01040bdfbfd83b561cf1c506dcfad74f17b53087831ce6f2bd",
+  "size": 5931364,
+  "sha256": "45de1cc2edd593b17c9bf257cedf8af3bd59c40736b856d0b0d4b2c5d95e39b4",
   "minApk": 4,
-  "notes": "Stones fly off the tires, and the game now fixes a black screen by itself."
+  "notes": "Fixed the frozen picture in online races without bots. Rally now runs through real woods, throws more dirt, and drifts on its own when you steer into a corner on the gas."
  }
 }
