@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 135,
-  "name": "1.8",
+  "ver": 136,
+  "name": "1.9",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 5913785,
-  "sha256": "bb82c585036d40b7eb4dac29f542bd0ff4d4f4b1ac43af0bb5d3a4b91f743856",
+  "size": 5914571,
+  "sha256": "5ae0c35dcd0e40ea2ecb1857c27915140bef8404b3d6389e61062bb97670d218",
   "minApk": 4,
-  "notes": "Rally cars, replays of your run, watch any opponent, correct places and a new NASCAR body."
+  "notes": "Fixes online rally: slow phones no longer get stuck, and black screens."
  }
 }
