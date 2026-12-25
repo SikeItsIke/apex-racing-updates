@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 131,
-  "name": "1.4",
+  "ver": 132,
+  "name": "1.5",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 4831291,
-  "sha256": "2023cda576e9df8ddcc58e7f451c67cfaece5f32d03b96c41a40442ee1857fae",
+  "size": 4841295,
+  "sha256": "46bcd66cc32800ed88008be74135f5d3dd361b6f41767f3b7fe9d48d0bb24ba6",
   "minApk": 4,
-  "notes": "Winter, summer and fall tracks, solid trees and stands, and smoother multiplayer."
+  "notes": "Smoother racing, flicker fixes and more settings."
  }
 }
