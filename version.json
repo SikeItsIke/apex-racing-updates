@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 139,
-  "name": "1.12",
+  "ver": 140,
+  "name": "2.3",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 6151154,
-  "sha256": "0f20f271783a21ded244b189d21a49773ffb210d39700087f19e6e9bbc88edb9",
+  "size": 6153424,
+  "sha256": "de1afa9afa2b6b6e0f2124f5d5408ecfdc5d4e425b6dd5efcbcbee9e3103a68a",
   "minApk": 4,
-  "notes": "Sound stops when you leave a race. Replay cameras: Auto, Follow and First person, and they stay out of walls and the ground. Arrow and slide sensitivity in settings. The host turns hitboxes on or off for the whole race."
+  "notes": "Rally is dirt from bank to bank with nothing that slows you down. New drifting for the kart and the rally car: the tail really swings out and the wheels spin. Stones fly depending on how you slide and how much gas you use."
  }
 }
