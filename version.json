@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 143,
-  "name": "2.6",
+  "ver": 144,
+  "name": "2.7",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 6105501,
-  "sha256": "82dbfce2fa723b3853ce16bf2879fe5d7dc73772007a56d6233a848dba99cd65",
+  "size": 6133069,
+  "sha256": "656cd06a2664f675a765387dc5482b38be773908e4ec36372b19b4ecd04386c1",
   "minApk": 4,
-  "notes": "Single player has a Bot hitboxes switch right above Race. Rally cars have a lot more pull out of a drift and a lower top speed."
+  "notes": "HD graphics and sound pack, new trees, skies, ground, crowds and engines, quick setup for speed or looks"
  }
 }
