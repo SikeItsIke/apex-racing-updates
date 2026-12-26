@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 146,
-  "name": "2.9",
+  "ver": 147,
+  "name": "3.0",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 6135308,
-  "sha256": "7e780ef329c1e8fbc97050866dc725047d5f6362bd9f3d1727cf7954113dd635",
+  "size": 6135309,
+  "sha256": "062466ced21e34b52f4c95d80a20c69a7a5013aeaebc3ecd15960e63194990a0",
   "minApk": 4,
-  "notes": "Three new tracks for every sport in small, medium and big, and speed bumps instead of jumps for go-karts"
+  "notes": "Fixes the faded Join button in open parties"
  }
 }
