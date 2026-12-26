@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 147,
-  "name": "3.0",
+  "ver": 148,
+  "name": "3.1",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 6135309,
-  "sha256": "062466ced21e34b52f4c95d80a20c69a7a5013aeaebc3ecd15960e63194990a0",
+  "size": 7185163,
+  "sha256": "c858ace220a953d304a1b0bf0354cb86d3e36ee20ed4e0381dba4db7f626cec6",
   "minApk": 4,
-  "notes": "Fixes the faded Join button in open parties"
+  "notes": "Snowmobiles with three snow tracks, dirt bike rail fix, harder rally walls and a clear F1 cockpit view"
  }
 }
