@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 145,
-  "name": "2.8",
+  "ver": 146,
+  "name": "2.9",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 6105627,
-  "sha256": "c4d37eebd96f9a40ee6cdc65f8fc42b67f31f9f9ef0b928e1c2385106aea1279",
+  "size": 6135308,
+  "sha256": "7e780ef329c1e8fbc97050866dc725047d5f6362bd9f3d1727cf7954113dd635",
   "minApk": 4,
-  "notes": "Goes back to how the game was in 2.6"
+  "notes": "Three new tracks for every sport in small, medium and big, and speed bumps instead of jumps for go-karts"
  }
 }
