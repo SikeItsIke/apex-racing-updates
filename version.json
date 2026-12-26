@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 150,
-  "name": "3.3",
+  "ver": 151,
+  "name": "3.4",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 7194198,
-  "sha256": "d939eeafabf76a8fd87593efcd77ea7dc781dfcbbcc3c58bc120fb7a827a5231",
+  "size": 7220769,
+  "sha256": "7dbe5b31b84bb57618c22c25fa0c88056b62747fad12d45b597f77c3e246b4b4",
   "minApk": 4,
-  "notes": "Real flips with weight, hits no longer whip you round, solid jumps, camera stays out of things"
+  "notes": "Whole new look for every race: real snow, mud and tarmac, tyre tracks, evening skies, soft shadows, reflections, spray and headlight beams. No motion blur. Hits keep you straighter"
  }
 }
