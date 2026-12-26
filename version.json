@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 148,
-  "name": "3.1",
+  "ver": 149,
+  "name": "3.2",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 7185163,
-  "sha256": "c858ace220a953d304a1b0bf0354cb86d3e36ee20ed4e0381dba4db7f626cec6",
+  "size": 7187215,
+  "sha256": "2dd841f787484c49d3801ffe6bd45b54edf139c515f0be02e334296d8fdbf864",
   "minApk": 4,
-  "notes": "Snowmobiles with three snow tracks, dirt bike rail fix, harder rally walls and a clear F1 cockpit view"
+  "notes": "New steel guardrails, marshals get you going in 3 seconds, snowmobile tracks twice as wide with the jumps down the middle"
  }
 }
