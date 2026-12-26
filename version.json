@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 141,
-  "name": "2.4",
+  "ver": 142,
+  "name": "2.5",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 6103241,
-  "sha256": "55d1be971ae79f055ffd70112b21d12a5959b579df303d91ecc5df4b344552b1",
+  "size": 6105180,
+  "sha256": "01665fd292848af4e29972e40c68c83e3589d60871ecb6379850c14196444f9d",
   "minApk": 4,
-  "notes": "Two new outdoor kart tracks with bridges you jump over and drive under, one in the snow and one in the fall. Summer stays indoors. The whole kart track is fast from wall to wall, and nobody flies over the wall any more."
+  "notes": "Rally cars are a bit slower and slide the whole time, with no more switching between drifting and driving straight."
  }
 }
