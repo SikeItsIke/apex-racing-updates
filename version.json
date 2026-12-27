@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 153,
-  "name": "3.6",
+  "ver": 154,
+  "name": "3.7",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 11189028,
-  "sha256": "1d76938138815f2aea9f32d639d829482904e58c1e3e5185f962a03f6aa85536",
+  "size": 11016339,
+  "sha256": "28765e8900974e82f39c710aecf460de509dab0cd6e5a603df0be6177f5551df",
   "minApk": 4,
-  "notes": "Mayhem mode, new car bodies, new customize screen, much fuller scenery, new sparks, smoke and debris. Everyone needs this version to race online together."
+  "notes": "Go-kart, motorbike and snowmobile are back, in Mayhem only. Everyone needs this version to race online together."
  }
 }
