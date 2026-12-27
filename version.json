@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 152,
-  "name": "3.5",
+  "ver": 153,
+  "name": "3.6",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 12463906,
-  "sha256": "47912165830024cb260a47c10d57d29f94efcca3f0c9350388410ba04a951cfb",
+  "size": 11189028,
+  "sha256": "1d76938138815f2aea9f32d639d829482904e58c1e3e5185f962a03f6aa85536",
   "minApk": 4,
-  "notes": "All new textures: real-looking trees, ground, rock, buildings, crowds and barriers. Bots leave the grid straight and drive their own lines. Cleaner camera"
+  "notes": "Mayhem mode, new car bodies, new customize screen, much fuller scenery, new sparks, smoke and debris. Everyone needs this version to race online together."
  }
 }
