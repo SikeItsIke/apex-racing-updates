@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 155,
-  "name": "3.8",
+  "ver": 156,
+  "name": "3.9",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 11164754,
-  "sha256": "3d8b36edeb501b02566de6b434b3ce66ee1aa01f69bbb31d6d68766de66e26a3",
+  "size": 31383466,
+  "sha256": "0edfe4a9e5e109b6fc8522fe87b73f58aa04ea1f5219073956c2c737d5baaaa6",
   "minApk": 4,
-  "notes": "Mayhem has no jumps now, just three divots. Cars that hit the guardrail high enough go over it, and seven big marshals carry them back. Hitboxes match the vehicles. Everyone needs this version to race online together."
+  "notes": "Rebuilt in Blender: new rally cars, stock cars and F1 cars with real grilles, headlights, wheels, clear windows and roll cages, plus new trees, plants, ground, canyon and mountains, with soft shadows baked in."
  }
 }
