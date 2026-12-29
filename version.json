@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 157,
-  "name": "4.0",
+  "ver": 158,
+  "name": "4.1",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 31626651,
-  "sha256": "71362c0f57120473f56dd4ca256cb9ce12e8b70eea1d4d9327785ed96ffa8871",
+  "size": 30857428,
+  "sha256": "3f81de3af4dd292315578f2e65809f8a479c82435c70bad05de921584e608913",
   "minApk": 4,
-  "notes": "New trees: 16 different kinds, each with its own color and size, growing in groups with open fields between them, and solid up close. The far hills now have woods and fields."
+  "notes": "Smoother racing: everything loads before the lights go green, trees no longer change as you get close, the map now ends at a wall of trees or cliffs just past the track, and picture sharpness stays steady during a race. New preview videos filmed from the current game."
  }
 }
