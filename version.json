@@ -14,12 +14,12 @@
   "notes": "Real weight on the bikes, heavier crashes, Simple, Medium and Pro graphics, and glossier cars and bikes."
  },
  "web": {
-  "ver": 159,
-  "name": "4.2",
+  "ver": 160,
+  "name": "4.3",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 30865274,
-  "sha256": "218671bd2064724732ba905343cc42ba46f0d5ea75d0a657882149affcf36a89",
+  "size": 30865782,
+  "sha256": "f29aa58fb04e51ec0dc995ff8b745b13715d3bf5d751c4dbb4ba59e7d5dc5d84",
   "minApk": 4,
-  "notes": "Online racing fixed: every player sees every car where it really is, even if somebody's phone is slow. Crashes now push both cars. Lighter to run, and it adjusts itself faster when a phone struggles. Replays show what really happened, crashes included."
+  "notes": "Everything in one: invites are a link again that friends tap to join, every player sees every car where it really is, crashes push both cars, it runs lighter, and replays show what really happened."
  }
 }
