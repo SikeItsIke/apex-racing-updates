@@ -17,9 +17,9 @@
   "ver": 159,
   "name": "4.2",
   "url": "https://raw.githubusercontent.com/SikeItsIke/apex-racing-updates/main/app/index.html",
-  "size": 30857936,
-  "sha256": "318f2a614258d817f20bbefc96f489034c43716d4b45b0a57238e4ce7b9d6e7b",
+  "size": 30865274,
+  "sha256": "218671bd2064724732ba905343cc42ba46f0d5ea75d0a657882149affcf36a89",
   "minApk": 4,
-  "notes": "Invites are now a link. Friends tap it to join your race from the app or right in their browser."
+  "notes": "Online racing fixed: every player sees every car where it really is, even if somebody's phone is slow. Crashes now push both cars. Lighter to run, and it adjusts itself faster when a phone struggles. Replays show what really happened, crashes included."
  }
 }
